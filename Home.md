@@ -172,3 +172,5 @@ Ahora para usar los parámetros en las respuestas del bot podemos hacer lo sigui
 
 Agregamos un $personas cuando queramos usar el parámetro que nos provee el usuario.
 
+De la misma manera haremos lo mismo con @sys.date y @sys.time
+
