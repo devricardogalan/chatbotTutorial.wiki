@@ -133,9 +133,12 @@ Otra por el tiempo y la fecha.
 Un Entity es un keyword extraída de alguna Training Phrase, en la que el valor posteriormente puede ser usada como parámetro. No es necesario crear entidades para cada palabra en una oración, sólo las que van a ser utilizadas para el Fulfillment. DialogFlow tiene varios sistemas pre-existentes, (empiezan con sys) para de esta manera facilitar los conceptos más populares.
 
 Estaremos usando 3 entities del sistema:
-**@sys.number** – para el número de personas.
-**@sys.date** – para la fecha.
-**@sys.time** – para el tiempo de la  reservación.
+
+- **@sys.number** – para el número de personas.
+
+- **@sys.date** – para la fecha.
+
+- **@sys.time** – para el tiempo de la  reservación.
 
 También es posible usar **@sys.date-time** para manejar el tiempo y la fecha de manera simultánea, pero sería más difícil para DialogFlow de entender algunos pedidos del usuario y  los valores extraídos no serán satisfactorios.
 
