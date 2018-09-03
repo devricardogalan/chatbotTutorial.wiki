@@ -144,7 +144,7 @@ También es posible usar **@sys.date-time** para manejar el tiempo y la fecha de
 
 ## Entidad de personas:
 
-Como usaremos entities del sistema, no es necesario crear nuevas para nuestro Intent. Entonces simplemente crearemos, entonces solo empezaremos a añadir Training Phrases.
+Como usaremos entities del sistema, no es necesario crear nuevas para nuestro Intent. Entonces sólo empezaremos a añadir Training Phrases.
 Si observamos el primer diagrama, observaremos qué clase de oración necesitamos agregar. Las nuevas frases deben de incluir fecha de reservación, como:
 -	Quiero una reservación para 3
 -	Quiero hacer una reservación para 5
