@@ -16,14 +16,14 @@ Una vez dentro podemos crear nuestro agente en la siguiente opción.
 ![imagen2](https://github.com/devricardogalan/chatbotTutorial/blob/master/images/foto2.jpg)
 
 Nuestro Bot será llamado ChatBot-Curso, pondremos también el idioma el cuál será español y nuestra Zona horaria.  De ésta manera ya tenemos a nuestro Bot creado. Ahora hagamos que nuestro Bot nos salude de vuelta.
-Por ahora, nuestro Bot no sabe como responder al input de nuestro usuario. Así que, primero vamos a darle un poco de personalidad y hagamos que nos responda hola y se presente. 
+Por ahora, no sabe como responder al input del usuario. Así que, primero vamos a darle un poco de personalidad y hagamos que nos responda hola y se presente. 
 
 Hacemos click en el Default Welcome Intent.
 
 ![imagen3](https://github.com/devricardogalan/chatbotTutorial/blob/master/images/foto3.jpg)
 
-Próximamente cubriremos los Intents, Training phrases y Responses así que hagan como si no existiesen, por ahora síganme.
-Agreguemos Hola o un ¿Todo bien?, colocándolas como respuestas y presionando enter una después de otra.
+Próximamente cubriremos los Intents, Training phrases y Responses así que hagan como si no existiesen, sólo siganme.
+Agreguemos Hola o un ¿Todo bien?, colocándolas como training phrases y presionando enter una después de otra.
 
 ![imagen4](https://github.com/devricardogalan/chatbotTutorial/blob/master/images/foto4.jpg)
 
@@ -73,7 +73,7 @@ Le damos click a Agregar una aplicación nueva y seguimos los pasos solicitados.
 
 ![imagen12](https://github.com/devricardogalan/chatbotTutorial/blob/master/images/foto12.jpg)
 
-En la página que se abre, vamos a Generación de Token, sin embargo esta debe estar asociada a una página. Así que ingresamos en nuestro Facebook y vamos hacia la opción de administrar páginas.
+En la página que se abre, vamos a Generación de Token, sin embargo debe de estar asociada a una página. Así que ingresamos en nuestro Facebook y vamos hacia la opción de administrar páginas.
 
 ![imagen13](https://github.com/devricardogalan/chatbotTutorial/blob/master/images/foto13.jpg)
 
